@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills Survey</title>
+</head>
+<body>
+
+    <h1> Developer Skills Survey</h1>
+    <p>Tell us what you know!</p>
+
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="fullname" required><br><br>
+
+        <h2>Which languages do you know? (Check all that apply)</h2>
+        
+        <input type="checkbox" id="html" name="language" value="html">
+        <label for="html">HTML</label><br>
+
+        <input type="checkbox" id="css" name="language" value="css">
+        <label for="css">CSS</label><br>
+
+        <input type="checkbox" id="js" name="language" value="javascript">
+        <label for="js">JavaScript</label><br>
+
+        <input type="checkbox" id="python" name="language" value="python">
+        <label for="python">Python</label><br>
+
+        <input type="checkbox" id="sql" name="language" value="sql">
+        <label for="sql">SQL / Database</label><br><br>
+
+        <h2>What are your learning goals?</h2>
+
+        <input type="checkbox" id="job" name="goal" value="get_job">
+        <label for="job">Get a Job</label><br>
+
+        <input type="checkbox" id="freelance" name="goal" value="freelance">
+        <label for="freelance">Start Freelancing</label><br>
+
+        <input type="checkbox" id="fun" name="goal" value="hobby">
+        <label for="fun">Just for Fun</label><br><br>
+
+        <h2>Current Level</h2>
+        <input type="radio" id="beg" name="level" value="beginner" checked>
+        <label for="beg">Beginner</label><br>
+
+        <input type="radio" id="int" name="level" value="intermediate">
+        <label for="int">Intermediate</label><br>
+
+        <input type="radio" id="exp" name="level" value="expert">
+        <label for="exp">Expert</label><br><br>
+
+        <button type="submit">Submit Survey</button>
+    </form>
+
+</body>
+</html>
